@@ -1,0 +1,21 @@
+body{
+    background-color:burlywood ;
+    text-align: center;
+
+}
+
+button{
+    border-radius: 30px;
+   width: 300px;
+   height: 100px;
+   background-color:brown;
+}
+
+h1{
+    color: rgb(248, 8, 8);
+    font-size: 50px;
+}
+
+#boton2, #boton{
+    font-size: 30px;
+}
